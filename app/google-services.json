@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "494878588107",
+    "project_id": "questfirebase-de53e",
+    "storage_bucket": "questfirebase-de53e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:494878588107:android:65e21f856396c50a2f6f4e",
+        "android_client_info": {
+          "package_name": "com.example.questfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfv4OXTXSCxAeLuzjScj6NDWBwerKrDyU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
